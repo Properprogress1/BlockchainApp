@@ -1,0 +1,37 @@
+{
+  "name": "blockchain-asset-registry",
+  "version": "1.0.0",
+  "description": "Blockchain Engineer Assessment - Asset Registry System",
+  "main": "index.js",
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node",
+    "backend": "node backend/server.js",
+    "analyze": "node backend/analytics.js",
+    "interact": "hardhat run scripts/interact.js --network localhost",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": ["blockchain", "ethereum", "solidity", "asset-registry"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.9.0",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "cors": "^2.8.5",
+    "chart.js": "^4.4.0",
+    "chartjs-node-canvas": "^4.1.6"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "nodemon": "^3.0.1",
+    "chai": "^4.3.10"
+  }
+}
